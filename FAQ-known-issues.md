@@ -1,0 +1,1 @@
+- If running a retrieval on a Jupyter Notebook, multithreading won't work if the simulator is defined in a Jupyter cell. Either move the whole code to a .py script or define the simulator in a .py file and import it in your Jupyter Notebook.
